@@ -1,1 +1,2 @@
-Test
+# Description
+The Calorie Tracker app is a Spring Boot web application that helps users manage their dietary intake by tracking calories from various food items. It features user and admin authentication, profile management, BMI calculation, and daily and weekly calorie monitoring. Users can log their calorie intake through interactions with integrated food and calorie databases. The app also offers profile management, BMI retrieval, and basic data management for calorie logs, providing an engaging experience for individuals committed to maintaining a healthy diet.
