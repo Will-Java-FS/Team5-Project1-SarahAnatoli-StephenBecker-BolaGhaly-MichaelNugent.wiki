@@ -1,3 +1,3 @@
-* # [Project Description](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/Project-Description)
-* # [User Stories](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/User-Stories)
-* # [Database Tables](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/Database-Tables)
+* [Project Description](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/Project-Description)
+* [User Stories](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/User-Stories)
+* [Database Tables](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/Database-Tables)
