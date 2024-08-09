@@ -129,7 +129,7 @@
       - Users can customize messages and achievements before sharing.
 
 # User stories for each team member:
-Michael Nugent: #1, #2, #3, #4
-Stephen Becker: #6, #7, #8, #9
-Sarah Anatoli: #10, #11, #12, #16
-Bola Ghaly: #5, #13, #14, #15
+- Michael Nugent: #1, #2, #3, #4
+- Stephen Becker: #6, #7, #8, #9
+- Sarah Anatoli: #10, #11, #12, #16
+- Bola Ghaly: #5, #13, #14, #15
