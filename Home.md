@@ -1,7 +1,3 @@
-* [Project Description](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/Project-Description)
-* [User Stories](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/User-Stories)
-* [Database Tables](https://github.com/Will-Java-FS/Team5-Project1-SarahAnatoli-StephenBecker-BolaGhaly-MichaelNugent/wiki/Database-Tables)
-
 # Technology Project Requirements 
 ## Presentation date: August 23rd 2024
 -	You will be working in small groups to create an application of your choice.
