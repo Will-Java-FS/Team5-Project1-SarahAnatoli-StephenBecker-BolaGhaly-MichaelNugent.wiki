@@ -29,8 +29,7 @@
 5. **Password Reset**
    - **As a user,** I want to reset my password in case I forget it, so that I can regain access to my account.
    - **Acceptance Criteria:**
-     - Users can request a password reset email.
-     - Users can set a new password using a secure link sent to their email.
+     - Users can request to reset their password.
 
 ---
 
@@ -93,13 +92,7 @@
       - Users can access a history of their logged food items and calories over time.
       - Users can filter and sort history by date range or meal type.
 
-14. **Export and Share Reports**
-    - **As a user,** I want to export and share my calorie and nutrition reports with my nutritionist or fitness coach so that I can receive professional feedback.
-    - **Acceptance Criteria:**
-      - Users can generate reports in PDF or Excel format.
-      - Users can share reports via email or download them for offline access.
-
-15. **Data Privacy and Security**
+14. **Data Privacy and Security**
     - **As a user,** I want my personal data to be securely stored and protected so that I can trust the application with my information.
     - **Acceptance Criteria:**
       - User data is encrypted and stored securely in the database.
@@ -109,36 +102,34 @@
 
 # Admin Features
 
-16. **User Management**
+15. **User Management**
     - **As an admin,** I want to manage user accounts and profiles so that I can ensure the platform's integrity and assist users with account issues.
     - **Acceptance Criteria:**
       - Admins can view, edit, and delete user accounts.
       - Admins can reset passwords and manage user roles.
 
-17. **Food Database Management**
-    - **As an admin,** I want to manage the food and calorie database so that I can ensure accurate and up-to-date information is available to users.
+16. **Food Database Management**
+    - **As a User,** I want to manage the food items in the database so that I can ensure accurate and up-to-date information is available to me.
     - **Acceptance Criteria:**
-      - Admins can add, update, and remove food items from the database.
-      - Admins can import data from external sources or APIs.
-
-18. **System Monitoring and Maintenance**
-    - **As an admin,** I want to monitor system performance and perform maintenance tasks so that I can ensure the application runs smoothly for all users.
-    - **Acceptance Criteria:**
-      - Admins receive alerts for system issues or outages.
-      - Admins can access logs and analytics for performance monitoring.
-
+      - Users can add, update, and remove food items from the database.
 ---
 
 # Additional User Stories
 
-19. **Push Notifications**
+17. **Push Notifications**
     - **As a user,** I want to receive push notifications for meal reminders and calorie intake alerts so that I can stay on track with my dietary goals.
     - **Acceptance Criteria:**
       - Users can enable or disable push notifications in settings.
       - Notifications are sent based on user preferences and daily calorie goals.
 
-20. **Social Sharing**
+18. **Social Sharing**
     - **As a user,** I want to share my achievements and progress on social media platforms so that I can motivate others and celebrate my milestones.
     - **Acceptance Criteria:**
       - Users can share their progress directly to social media from the app.
       - Users can customize messages and achievements before sharing.
+
+# User stories for each team member:
+Michael Nugent: #1, #2, #3, #4
+Stephen Becker: #6, #7, #8, #9
+Sarah Anatoli: #10, #11, #12, #16
+Bola Ghaly: #5, #13, #14, #15
