@@ -1,13 +1,13 @@
 # User Authentication and Profile Management
 
 1. **User Registration**
-   - **As a new user,** I want to register an account using my email and a password so that I can start tracking my calories.
+   - **As a new user,** I want to register an account using my ~~email~~ username and a password so that I can start tracking my calories.
    - **Acceptance Criteria:**
      - Users can register by providing a unique email and password.
      - Users receive a confirmation email upon successful registration.
 
 2. **User Login**
-   - **As a registered user,** I want to log in using my email and password so that I can access my calorie tracking dashboard.
+   - **As a registered user,** I want to log in using my ~~email~~ username and password so that I can access my calorie tracking dashboard.
    - **Acceptance Criteria:**
      - Users can log in with valid credentials.
      - Users are redirected to the dashboard after successful login.
